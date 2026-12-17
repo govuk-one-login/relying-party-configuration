@@ -147,7 +147,6 @@ docker/dynamodb/**
 
 # Terraform outputs
 infra/.terraform
-infra/.terraform.lock.hcl
 
 # Acceptance tests
 acceptance-tests/node_modules/
